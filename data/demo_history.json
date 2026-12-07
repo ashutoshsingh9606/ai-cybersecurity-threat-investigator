@@ -1,0 +1,79 @@
+[
+  {
+    "id": 7,
+    "date_time": "2026-11-29 09:21:25",
+    "phishing_score": 50,
+    "network_score": 90,
+    "malware_score": 0,
+    "log_score": 90,
+    "overall_score": 90,
+    "risk": "High Risk",
+    "recommendations": "[\"Avoid suspicious URLs\", \"Review network activity\", \"Investigate security logs\"]"
+  },
+  {
+    "id": 6,
+    "date_time": "2026-11-29 05:20:26",
+    "phishing_score": 20,
+    "network_score": 0,
+    "malware_score": 0,
+    "log_score": 0,
+    "overall_score": 20,
+    "risk": "Suspicious",
+    "recommendations": "[\"Avoid suspicious URLs\"]"
+  },
+  {
+    "id": 5,
+    "date_time": "2026-11-28 16:49:50",
+    "phishing_score": 50,
+    "network_score": 100,
+    "malware_score": 0,
+    "log_score": 90,
+    "overall_score": 100,
+    "risk": "High Risk",
+    "recommendations": "[\"Avoid suspicious URLs\", \"Review network activity\", \"Investigate security logs\"]"
+  },
+  {
+    "id": 4,
+    "date_time": "2026-11-28 16:47:43",
+    "phishing_score": 50,
+    "network_score": 100,
+    "malware_score": 0,
+    "log_score": 90,
+    "overall_score": 100,
+    "risk": "High Risk",
+    "recommendations": "[\"Avoid suspicious URLs\", \"Review network activity\", \"Investigate security logs\"]"
+  },
+  {
+    "id": 3,
+    "date_time": "2026-11-28 15:13:36",
+    "phishing_score": 20,
+    "network_score": 0,
+    "malware_score": 0,
+    "log_score": 0,
+    "overall_score": 20,
+    "risk": "Suspicious",
+    "recommendations": "[\"Avoid suspicious URLs\"]"
+  },
+  {
+    "id": 2,
+    "date_time": "2026-11-28 14:52:03",
+    "phishing_score": 0,
+    "network_score": 0,
+    "malware_score": 0,
+    "log_score": 0,
+    "overall_score": 0,
+    "risk": "Low Risk",
+    "recommendations": "[]"
+  },
+  {
+    "id": 1,
+    "date_time": "2026-11-28 14:47:22",
+    "phishing_score": 50,
+    "network_score": 100,
+    "malware_score": 20,
+    "log_score": 90,
+    "overall_score": 100,
+    "risk": "High Risk",
+    "recommendations": "[\"Avoid suspicious URLs\", \"Review network activity\", \"Scan file using antivirus\", \"Investigate security logs\"]"
+  }
+]
