@@ -162,27 +162,50 @@ and security recommendations.
 The SQLite database and knowledge graph HTML file
 are generated locally when required.
 
-## ⚙️ Installation and Setup
+### Installation on macOS
 
-### Step 1: Create a virtual environment
+#### 1. Clone the repository
 
-    py -3.13 -m venv venv
+```bash
+git clone https://github.com/ashutoshsingh9606/ai-cybersecurity-threat-investigator.git
+cd ai-cybersecurity-threat-investigator
+```
 
-### Step 2: Activate the virtual environment
+#### 2. Create a virtual environment
 
-    venv\Scripts\activate
+```bash
+python3 -m venv venv
+```
 
-### Step 3: Install dependencies
+#### 3. Activate the virtual environment
 
-    python -m pip install -r requirements.txt
+```bash
+source venv/bin/activate
+```
 
-### Step 4: Run the application
+#### 4. Install required dependencies
 
-    python app.py
+```bash
+python -m pip install -r requirements.txt
+```
 
-### Step 5: Open the dashboard
+#### 5. Run the application
 
-    http://127.0.0.1:8000
+```bash
+python app.py
+```
+
+#### 6. Open the application in your browser
+
+http://localhost:8000
+
+**Tested Environment:**
+
+- Operating System: macOS
+- Device: MacBook Air M5 (Apple Silicon)
+- Python Version: 3.14.6
+- IDE: Visual Studio Code
+
 
 ## 🔄 System Workflow
 
