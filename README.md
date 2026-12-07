@@ -1,6 +1,10 @@
 # 🛡️ Cyber Sentinel
 ## AI Cybersecurity Threat Investigator
 
+## Live Demo
+
+[Click here to access Cyber Sentinel](https://ai-cybersecurity-threat-investigator.onrender.com)
+
 > Intelligence meets security.
 
 Cyber Sentinel is an AI-powered cybersecurity investigation
