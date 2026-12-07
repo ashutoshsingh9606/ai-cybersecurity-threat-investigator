@@ -102,21 +102,30 @@ and security recommendations.
 
 ![Dashboard](screenshots/dashboard.png)
 
-### 2. Multi-Agent AI Architecture
+### 2. Quick Scan
 
-![AI Architecture](screenshots/architecture.png)
+![Quick Scan](screenshots/quick-scan.png)
 
-### 3. Threat Investigation Results
+### 3. Advanced Threat Investigation
 
-![Investigation](screenshots/investigation.png)
+![Advanced Investigation](screenshots/advanced-investigation.png)
 
-### 4. Threat Analytics
+### 4. Threat Analysis Results
+
+![Threat Analysis](screenshots/threat-analysis.png)
+
+### 5. Threat Analytics
 
 ![Analytics](screenshots/analytics.png)
 
-### 5. Semantic Knowledge Graph
+### 6. Semantic Knowledge Graph
 
 ![Knowledge Graph](screenshots/knowledge-graph.png)
+
+
+### 7. Incident History
+
+![Incident History](screenshots/incident-history.png)
 
 ---
 
